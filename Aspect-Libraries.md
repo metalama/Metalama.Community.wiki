@@ -1,5 +1,3 @@
-# Aspect Libraries
-
 ## Atesh.Metalama
 
 **Author**: By Onur "Xtro" Er, Atesh Entertainment Inc. onurer@gmail.com
